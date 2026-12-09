@@ -3,6 +3,9 @@
 A **C-style C++17** scanner for historical stock-price seasonality, with a Python
 `yfinance` downloader and a standalone interactive **Plotly** HTML dashboard.
 
+For step-by-step usage and a guide to exploring the results, see the
+[wiki](wiki/Home.md).
+
 The C++ engine compares every earlier/later trading-date pair **within a calendar
 year**, groups identical month/day pairs across years, and reports the best and
 worst mean adjusted-price returns. These are *in-sample* comparisons and are
